@@ -40,7 +40,7 @@ type Expert = {
 const EXPERTS: readonly Expert[] = [
   { cueId: "e2", name: "Yann LeCun", role: "einer der Väter moderner KI", pct: 1, color: COLORS.green, nameWord: "Yann", valueWord: "unter", side: "left" },
   { cueId: "e3", name: "Geoffrey Hinton", role: "Nobelpreisträger", pct: 15, color: COLORS.yellow, nameWord: "Geoffrey", valueWord: "zehn", side: "right" },
-  { cueId: "e4", name: "Eliezer Yudkowsky", role: "KI-Sicherheitsforscher", pct: 95, color: COLORS.red, nameWord: "Eliezer", valueWord: "über", side: "left" },
+  { cueId: "e4", name: "Eliezer Yudkowsky", role: "KI-Sicherheitsforscher", pct: 95, color: COLORS.red, nameWord: "Eli", valueWord: "über", side: "left" },
 ];
 
 /**

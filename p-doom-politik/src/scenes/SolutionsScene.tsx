@@ -69,7 +69,7 @@ export const SolutionsScene: React.FC<{ readonly cues: Cues }> = ({ cues }) => {
   const threeAt = wordAt(x1, "Drei");
   const testAt = wordAt(x2, "Testen");
   const sealAt = wordAt(x2, "TÜV");
-  const treatyAt = wordAt(x3, "Verträge");
+  const treatyAt = wordAt(x3, "Abkommen");
   const statesAt = wordAt(x3, "28");
   const usaAt = wordAt(x3, "USA");
   const chinaAt = wordAt(x3, "China");
@@ -249,7 +249,7 @@ export const SolutionsScene: React.FC<{ readonly cues: Cues }> = ({ cues }) => {
         {/* Station 2: Verträge */}
         <div style={{ position: "absolute", left: W * 2, top: 0, width: W, height: 1080 }}>
           <div style={{ position: "absolute", left: 120, top: 80 }}>
-            <StationTitle n={2} text="Verträge" at={treatyAt} color={COLORS.yellow} />
+            <StationTitle n={2} text="Abkommen" at={treatyAt} color={COLORS.yellow} />
             <Beat at={wordAt(x3, "2023") - 2} enter="left" style={{ marginTop: 24 }}>
               <Tag bg={COLORS.ink} size={40}>
                 Bletchley Park · 2023

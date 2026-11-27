@@ -8,54 +8,64 @@
         {
           "id": "o1",
           "file": "audio/vo/open-o1.mp3",
-          "fileSeconds": 3.768,
-          "start": 0.152,
-          "end": 3.529,
-          "seconds": 3.377,
-          "caption": "Mai 2023. Ein einziger Satz geht um die Welt.",
+          "fileSeconds": 4.344,
+          "start": 0.147,
+          "end": 3.695,
+          "seconds": 3.548,
+          "caption": "Im Mai 2023 geht ein einziger Satz um die Welt.",
           "words": [
             {
-              "text": "Mai 2023",
-              "start": 0.05,
-              "end": 1.277
+              "text": "Im",
+              "start": 0.096,
+              "end": 0.258
             },
             {
-              "text": "Ein",
-              "start": 1.632,
-              "end": 1.84
+              "text": "Mai",
+              "start": 0.27,
+              "end": 0.455
             },
             {
-              "text": "einziger",
-              "start": 1.852,
-              "end": 2.257
-            },
-            {
-              "text": "Satz",
-              "start": 2.257,
-              "end": 2.581
+              "text": "zweitausenddreiundzwanzig",
+              "start": 0.467,
+              "end": 1.856
             },
             {
               "text": "geht",
-              "start": 2.581,
-              "end": 2.824
+              "start": 1.867,
+              "end": 2.064
+            },
+            {
+              "text": "ein",
+              "start": 2.075,
+              "end": 2.261
+            },
+            {
+              "text": "einziger",
+              "start": 2.272,
+              "end": 2.689
+            },
+            {
+              "text": "Satz",
+              "start": 2.7,
+              "end": 2.955
             },
             {
               "text": "um",
-              "start": 2.824,
-              "end": 2.928
+              "start": 2.967,
+              "end": 3.059
             },
             {
               "text": "die",
-              "start": 2.928,
-              "end": 3.032
+              "start": 3.071,
+              "end": 3.175
             },
             {
               "text": "Welt",
-              "start": 3.032,
-              "end": 3.449
+              "start": 3.187,
+              "end": 3.545
             }
           ],
-          "hash": "b579e68e3103"
+          "hash": "b9cf1cb5409d"
         },
         {
           "id": "o2",
@@ -598,89 +608,89 @@
         {
           "id": "e2",
           "file": "audio/vo/experts-e2.mp3",
-          "fileSeconds": 5.52,
-          "start": 0.106,
-          "end": 5.258,
-          "seconds": 5.152,
+          "fileSeconds": 5.856,
+          "start": 0.123,
+          "end": 5.161,
+          "seconds": 5.038,
           "caption": "Yann LeCun, einer der Väter moderner KI, hält die Angst für übertrieben: unter ein Prozent.",
           "words": [
             {
               "text": "Yann",
-              "start": 0.093,
-              "end": 0.324
+              "start": 0.096,
+              "end": 0.362
             },
             {
-              "text": "LeCun",
-              "start": 0.324,
-              "end": 0.775
+              "text": "Lö-Kün",
+              "start": 0.374,
+              "end": 0.779
             },
             {
               "text": "einer",
-              "start": 1.018,
-              "end": 1.181
+              "start": 0.918,
+              "end": 1.092
             },
             {
               "text": "der",
-              "start": 1.181,
-              "end": 1.296
+              "start": 1.103,
+              "end": 1.231
             },
             {
               "text": "Väter",
-              "start": 1.296,
-              "end": 1.574
+              "start": 1.242,
+              "end": 1.555
             },
             {
               "text": "moderner",
-              "start": 1.574,
-              "end": 1.991
+              "start": 1.566,
+              "end": 1.96
             },
             {
               "text": "KI",
-              "start": 1.991,
-              "end": 2.384
+              "start": 1.971,
+              "end": 2.388
             },
             {
               "text": "hält",
-              "start": 2.685,
-              "end": 2.812
+              "start": 2.585,
+              "end": 2.805
             },
             {
               "text": "die",
-              "start": 2.812,
-              "end": 2.963
+              "start": 2.816,
+              "end": 2.932
             },
             {
               "text": "Angst",
-              "start": 2.963,
-              "end": 3.194
+              "start": 2.943,
+              "end": 3.187
             },
             {
               "text": "für",
-              "start": 3.194,
-              "end": 3.299
+              "start": 3.198,
+              "end": 3.314
             },
             {
               "text": "übertrieben",
-              "start": 3.299,
-              "end": 3.819
+              "start": 3.325,
+              "end": 3.881
             },
             {
               "text": "unter",
-              "start": 4.236,
-              "end": 4.491
+              "start": 4.066,
+              "end": 4.309
             },
             {
               "text": "ein",
-              "start": 4.491,
-              "end": 4.607
+              "start": 4.321,
+              "end": 4.448
             },
             {
               "text": "Prozent",
-              "start": 4.606,
-              "end": 5.185
+              "start": 4.46,
+              "end": 5.038
             }
           ],
-          "hash": "7d075f99f4cf"
+          "hash": "6d1df5520233"
         },
         {
           "id": "e3",
@@ -737,54 +747,54 @@
         {
           "id": "e4",
           "file": "audio/vo/experts-e4.mp3",
-          "fileSeconds": 4.248,
-          "start": 0.139,
-          "end": 3.989,
-          "seconds": 3.85,
+          "fileSeconds": 4.536,
+          "start": 0.158,
+          "end": 3.848,
+          "seconds": 3.69,
           "caption": "Und Sicherheitsforscher Eliezer Yudkowsky sagt: über neunzig Prozent.",
           "words": [
             {
               "text": "Und",
-              "start": 0.049,
-              "end": 0.269
+              "start": 0.096,
+              "end": 0.362
             },
             {
               "text": "Sicherheitsforscher",
-              "start": 0.269,
-              "end": 1.079
+              "start": 0.374,
+              "end": 1.126
             },
             {
-              "text": "Eliezer",
-              "start": 1.079,
-              "end": 1.461
+              "text": "Eli-Eiser",
+              "start": 1.138,
+              "end": 1.531
             },
             {
               "text": "Yudkowsky",
-              "start": 1.461,
-              "end": 2.144
+              "start": 1.543,
+              "end": 2.133
             },
             {
               "text": "sagt",
-              "start": 2.144,
-              "end": 2.491
+              "start": 2.145,
+              "end": 2.469
             },
             {
               "text": "über",
-              "start": 2.804,
-              "end": 2.977
+              "start": 2.619,
+              "end": 2.816
             },
             {
               "text": "neunzig",
-              "start": 2.977,
-              "end": 3.348
+              "start": 2.828,
+              "end": 3.187
             },
             {
               "text": "Prozent",
-              "start": 3.348,
-              "end": 3.915
+              "start": 3.198,
+              "end": 3.719
             }
           ],
-          "hash": "565afcc41c54"
+          "hash": "500ae2942852"
         },
         {
           "id": "e5",
@@ -1848,29 +1858,44 @@
         {
           "id": "c5",
           "file": "audio/vo/coffee-c5.mp3",
-          "fileSeconds": 2.784,
-          "start": 0.145,
-          "end": 2.565,
-          "seconds": 2.42,
-          "caption": "Fachbegriff: instrumentelle Konvergenz.",
+          "fileSeconds": 3.912,
+          "start": 0.143,
+          "end": 3.245,
+          "seconds": 3.102,
+          "caption": "Der Fachbegriff dafür lautet: instrumentelle Konvergenz.",
           "words": [
             {
+              "text": "Der",
+              "start": 0.096,
+              "end": 0.27
+            },
+            {
               "text": "Fachbegriff",
-              "start": 0.049,
-              "end": 0.813
+              "start": 0.281,
+              "end": 0.814
+            },
+            {
+              "text": "dafür",
+              "start": 0.825,
+              "end": 1.126
+            },
+            {
+              "text": "lautet",
+              "start": 1.138,
+              "end": 1.566
             },
             {
               "text": "instrumentelle",
-              "start": 1.079,
-              "end": 1.704
+              "start": 1.694,
+              "end": 2.411
             },
             {
               "text": "Konvergenz",
-              "start": 1.704,
-              "end": 2.456
+              "start": 2.423,
+              "end": 3.094
             }
           ],
-          "hash": "623e8c460a5e"
+          "hash": "e74e51301371"
         }
       ]
     },
@@ -3123,84 +3148,84 @@
         {
           "id": "x3",
           "file": "audio/vo/solutions-x3.mp3",
-          "fileSeconds": 8.016,
-          "start": 0.131,
-          "end": 7.778,
-          "seconds": 7.647,
-          "caption": "Zweitens: Verträge. 2023 erkennen 28 Staaten die Risiken gemeinsam an, darunter die USA und China.",
+          "fileSeconds": 9.216,
+          "start": 0.144,
+          "end": 8.517,
+          "seconds": 8.373,
+          "caption": "Zweitens: Abkommen. 2023 erkennen 28 Staaten die Risiken gemeinsam an, darunter die USA und China.",
           "words": [
             {
               "text": "Zweitens",
-              "start": 0.05,
-              "end": 0.756
+              "start": 0.096,
+              "end": 0.721
             },
             {
-              "text": "Verträge",
-              "start": 0.999,
-              "end": 1.647
+              "text": "Abkommen",
+              "start": 0.906,
+              "end": 1.485
             },
             {
               "text": "2023",
-              "start": 1.96,
-              "end": 3.314
+              "start": 2.292,
+              "end": 3.75
             },
             {
               "text": "erkennen",
-              "start": 3.314,
-              "end": 3.731
+              "start": 3.762,
+              "end": 4.12
             },
             {
               "text": "28 Staaten",
-              "start": 3.731,
-              "end": 4.703
+              "start": 4.132,
+              "end": 5.347
             },
             {
               "text": "die",
-              "start": 4.703,
-              "end": 4.807
+              "start": 5.359,
+              "end": 5.463
             },
             {
               "text": "Risiken",
-              "start": 4.807,
-              "end": 5.2
+              "start": 5.475,
+              "end": 5.88
             },
             {
               "text": "gemeinsam",
-              "start": 5.2,
-              "end": 5.652
+              "start": 5.891,
+              "end": 6.4
             },
             {
               "text": "an",
-              "start": 5.652,
-              "end": 5.86
+              "start": 6.412,
+              "end": 6.667
             },
             {
               "text": "darunter",
-              "start": 6.138,
-              "end": 6.497
+              "start": 6.806,
+              "end": 7.164
             },
             {
               "text": "die",
-              "start": 6.497,
-              "end": 6.636
+              "start": 7.176,
+              "end": 7.315
             },
             {
               "text": "USA",
-              "start": 6.636,
-              "end": 7.133
+              "start": 7.326,
+              "end": 7.766
             },
             {
               "text": "und",
-              "start": 7.145,
-              "end": 7.284
+              "start": 7.778,
+              "end": 7.963
             },
             {
               "text": "China",
-              "start": 7.284,
-              "end": 7.7
+              "start": 7.975,
+              "end": 8.414
             }
           ],
-          "hash": "d7f3c157fdc3"
+          "hash": "d3d07a09e2c7"
         },
         {
           "id": "x4",
@@ -3339,69 +3364,74 @@
         {
           "id": "z1",
           "file": "audio/vo/closing-z1.mp3",
-          "fileSeconds": 5.856,
-          "start": 0.14,
-          "end": 5.615,
-          "seconds": 5.475,
-          "caption": "Wie hoch ist P(doom) also wirklich? Ein Prozent? Zwanzig? Neunzig?",
+          "fileSeconds": 8.4,
+          "start": 0.13,
+          "end": 7.708,
+          "seconds": 7.578,
+          "caption": "Wie hoch ist P(doom) also wirklich? Ein Prozent? Zwanzig Prozent? Neunzig Prozent?",
           "words": [
             {
               "text": "Wie",
-              "start": 0.049,
-              "end": 0.292
+              "start": 0.096,
+              "end": 0.293
             },
             {
               "text": "hoch",
-              "start": 0.292,
-              "end": 0.593
+              "start": 0.305,
+              "end": 0.536
             },
             {
               "text": "ist",
-              "start": 0.593,
-              "end": 0.778
+              "start": 0.548,
+              "end": 0.733
             },
             {
-              "text": "P",
-              "start": 0.778,
-              "end": 1.068
-            },
-            {
-              "text": "Doom",
-              "start": 1.276,
-              "end": 1.531
+              "text": "P-Doom",
+              "start": 0.744,
+              "end": 1.069
             },
             {
               "text": "also",
-              "start": 1.531,
-              "end": 1.762
+              "start": 1.08,
+              "end": 1.369
             },
             {
               "text": "wirklich",
-              "start": 1.762,
-              "end": 2.294
+              "start": 1.381,
+              "end": 1.96
             },
             {
               "text": "Ein",
-              "start": 2.607,
-              "end": 2.85
+              "start": 2.755,
+              "end": 2.975
             },
             {
               "text": "Prozent",
-              "start": 2.85,
-              "end": 3.51
+              "start": 2.986,
+              "end": 3.634
             },
             {
               "text": "Zwanzig",
-              "start": 3.822,
-              "end": 4.563
+              "start": 4.433,
+              "end": 4.988
+            },
+            {
+              "text": "Prozent",
+              "start": 5.0,
+              "end": 5.625
             },
             {
               "text": "Neunzig",
-              "start": 4.875,
-              "end": 5.535
+              "start": 6.424,
+              "end": 6.956
+            },
+            {
+              "text": "Prozent",
+              "start": 6.968,
+              "end": 7.581
             }
           ],
-          "hash": "aa4dd3c95327"
+          "hash": "a9ed150420ec"
         },
         {
           "id": "z2",

@@ -2,14 +2,15 @@
   "voice": "de-DE-FlorianMultilingualNeural",
   "rate": "+8%",
   "pitch": "+0Hz",
-  "notes": "Text wird exakt so gesprochen. Die mehrsprachige Stimme spricht englische Begriffe von selbst richtig aus: 'P-Doom' (nicht 'Pi-Doom', das wird zu 'Pai-Doom'), 'Alignment', 'AI Act'. 'caption' ist der Untertitel mit korrekter Schreibweise.",
+  "notes": "Text wird exakt so gesprochen. Aussprache-Schreibweisen: 'P-Doom' (nicht 'Pi-Doom'), 'Lö-Kün' = LeCun, 'Eli-Eiser' = Eliezer, Jahreszahlen nach 'Mai' ausschreiben. 'caption' ist der Untertitel mit korrekter Schreibweise.",
   "scenes": [
     {
       "id": "open",
       "lines": [
         {
           "id": "o1",
-          "text": "Mai 2023. Ein einziger Satz geht um die Welt."
+          "text": "Im Mai zweitausenddreiundzwanzig geht ein einziger Satz um die Welt.",
+          "caption": "Im Mai 2023 geht ein einziger Satz um die Welt."
         },
         {
           "id": "o2",
@@ -60,7 +61,8 @@
         },
         {
           "id": "e2",
-          "text": "Yann LeCun, einer der Väter moderner KI, hält die Angst für übertrieben: unter ein Prozent."
+          "text": "Yann Lö-Kün, einer der Väter moderner KI, hält die Angst für übertrieben: unter ein Prozent.",
+          "caption": "Yann LeCun, einer der Väter moderner KI, hält die Angst für übertrieben: unter ein Prozent."
         },
         {
           "id": "e3",
@@ -68,7 +70,8 @@
         },
         {
           "id": "e4",
-          "text": "Und Sicherheitsforscher Eliezer Yudkowsky sagt: über neunzig Prozent."
+          "text": "Und Sicherheitsforscher Eli-Eiser Yudkowsky sagt: über neunzig Prozent.",
+          "caption": "Und Sicherheitsforscher Eliezer Yudkowsky sagt: über neunzig Prozent."
         },
         {
           "id": "e5",
@@ -165,7 +168,7 @@
         },
         {
           "id": "c5",
-          "text": "Fachbegriff: instrumentelle Konvergenz."
+          "text": "Der Fachbegriff dafür lautet: instrumentelle Konvergenz."
         }
       ]
     },
@@ -275,7 +278,7 @@
         },
         {
           "id": "x3",
-          "text": "Zweitens: Verträge. 2023 erkennen 28 Staaten die Risiken gemeinsam an, darunter die USA und China."
+          "text": "Zweitens: Abkommen. 2023 erkennen 28 Staaten die Risiken gemeinsam an, darunter die USA und China."
         },
         {
           "id": "x4",
@@ -292,8 +295,8 @@
       "lines": [
         {
           "id": "z1",
-          "text": "Wie hoch ist P-Doom also wirklich? Ein Prozent? Zwanzig? Neunzig?",
-          "caption": "Wie hoch ist P(doom) also wirklich? Ein Prozent? Zwanzig? Neunzig?"
+          "text": "Wie hoch ist P-Doom also wirklich? Ein Prozent? Zwanzig Prozent? Neunzig Prozent?",
+          "caption": "Wie hoch ist P(doom) also wirklich? Ein Prozent? Zwanzig Prozent? Neunzig Prozent?"
         },
         {
           "id": "z2",
