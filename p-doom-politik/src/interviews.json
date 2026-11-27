@@ -1,0 +1,41 @@
+{
+  "notes": "Interview-Ausschnitte. start/end in Sekunden der Datei. Nach Änderungen: python3 scripts/generate_interview_levels.py",
+  "interview1": {
+    "file": "interviews/harms.mp3",
+    "label": "Interview 1",
+    "name": "Herr Harms",
+    "role": "IT-Lehrer",
+    "verdictLabel": "Einschätzung",
+    "verdict": "Unwahrscheinlich, aber ernst zu nehmen",
+    "start": 96.95,
+    "end": 127.7,
+    "phrases": [
+      "Ich weiß nicht, ob da unbedingt Panik verbreitet wird,",
+      "aber das ist durchaus eine ernstzunehmende Gefahr,",
+      "wenn ich bei ChatGPT z. B. gucke, dass er sich in Systeme einwählen kann",
+      "und in meinem Namen irgendwelche Handlungen vornimmt.",
+      "Dann ist das durchaus denkbar.",
+      "Und das ist ja mehr als eine algorithmische Wissensaneinanderreihung,",
+      "es ist ja tatsächlich als Form der Intelligenz zu verstehen.",
+      "Ich könnte mir sehr gut vorstellen, dass sie sich irgendwann selbstständig macht",
+      "und auch entgegen unserem Willen handelt.",
+      "Und das gilt es absolut einzuschränken und zu überwachen."
+    ]
+  },
+  "interview2": {
+    "file": "interviews/harms.mp3",
+    "label": "Interview 2",
+    "name": "Herr Harms",
+    "role": "IT-Lehrer",
+    "verdictLabel": "Vorschlag",
+    "verdict": "Ein unabhängiges Gremium",
+    "start": 295.6,
+    "end": 307.9,
+    "phrases": [
+      "Ich glaube, wir brauchen ein Gremium.",
+      "Wir brauchen ein unabhängiges Gremium,",
+      "was sich zusammensetzt aus Staat, aus Wirtschaft, aus Interessensverbänden.",
+      "Und dann könnte man da ein wenig Sicherheit schaffen."
+    ]
+  }
+}

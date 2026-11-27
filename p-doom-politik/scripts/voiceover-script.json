@@ -94,11 +94,32 @@
       ]
     },
     {
+      "id": "poll",
+      "lines": [
+        {
+          "id": "u1",
+          "text": "Und was denken wir? Wir haben selbst eine Umfrage gemacht."
+        },
+        {
+          "id": "u2",
+          "text": "Nur 14 Prozent halten eine existenzielle Gefahr für das realistischste Szenario. Die meisten glauben: KI bleibt kontrollierbar."
+        },
+        {
+          "id": "u3",
+          "text": "Mehr Sorgen machen ohnehin die Menschen, die KI nutzen. Das sagt jeder Zweite."
+        },
+        {
+          "id": "u4",
+          "text": "Und fast zwei Drittel wollen strengere Regeln."
+        }
+      ]
+    },
+    {
       "id": "teaser1",
       "lines": [
         {
           "id": "t1",
-          "text": "Wie real ist die Gefahr? Wir haben nachgefragt."
+          "text": "Wie real ist die Gefahr? Wir haben einen IT-Lehrer gefragt."
         }
       ]
     },
@@ -237,7 +258,7 @@
       "lines": [
         {
           "id": "t2",
-          "text": "Lässt sich dieses Rennen bremsen? Die zweite Einschätzung."
+          "text": "Wer soll das kontrollieren? Wir fragen noch einmal nach."
         }
       ]
     },

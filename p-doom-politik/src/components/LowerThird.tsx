@@ -8,6 +8,8 @@ export type LowerThirdProps = {
   readonly role: string;
   /** Wird Zeichen für Zeichen getippt, z. B. "10–20 %" */
   readonly pDoom: string;
+  /** Überschrift über dem getippten Wert, Standard "P(doom)" */
+  readonly valueLabel?: string;
   /** Frames pro getipptem Zeichen */
   readonly typeSpeed?: number;
 };
@@ -36,7 +38,8 @@ const Bar: React.FC<{
  * Bauchbinde: Name, Funktion und ein getippter P(doom)-Wert in drei
  * Farbbalken. Ein- und Ausfahrt richten sich nach der umgebenden Sequenz.
  */
-export const LowerThird: React.FC<LowerThirdProps> = ({ name, role, pDoom, typeSpeed = 3 }) => {
+export const LowerThird: React.FC<LowerThirdProps> = ({ name, role, pDoom, valueLabel = "P(doom)", typeSpeed = 3 }) => {
+  const long = pDoom.length > 8;
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
 
@@ -50,7 +53,8 @@ export const LowerThird: React.FC<LowerThirdProps> = ({ name, role, pDoom, typeS
   const badgeIn = useSpringAt(12, SPRINGS.smooth, 18) - exit;
 
   const typeStart = 24;
-  const typed = frame < typeStart ? "" : pDoom.slice(0, Math.floor((frame - typeStart) / typeSpeed) + 1);
+  const speed = long ? 1 : typeSpeed;
+  const typed = frame < typeStart ? "" : pDoom.slice(0, Math.floor((frame - typeStart) / speed) + 1);
   const typingDone = typed.length >= pDoom.length;
   const cursorOn = !typingDone || Math.floor(frame / 15) % 2 === 0;
 
@@ -104,16 +108,17 @@ export const LowerThird: React.FC<LowerThirdProps> = ({ name, role, pDoom, typeS
             color: COLORS.ink,
           }}
         >
-          P(doom)
+          {valueLabel}
         </div>
         <div
           style={{
             fontFamily: FONT.display,
-            fontSize: 84,
+            fontSize: long ? 52 : 84,
             lineHeight: 1,
             color: COLORS.ink,
             whiteSpace: "pre",
-            minWidth: `${(pDoom.length + 1) * 0.5}em`,
+            textTransform: "uppercase",
+            minWidth: `${(pDoom.length + 1) * 0.48}em`,
           }}
         >
           {typed}

@@ -68,14 +68,15 @@ const duckAmount = (frame: number): number => {
 /** Faktor für Interview-Slots: echte Interviews stummschalten die Musik. */
 const interviewFactor = (
   frame: number,
-  slots: readonly { id: SceneId; hasVideo: boolean }[],
+  slots: readonly { id: SceneId; hasMedia: boolean }[],
 ): number => {
   let factor = 1;
   for (const slot of slots) {
     const scene = SCENES[slot.id];
     const start = scene.from + TRANSITION_FRAMES / 2;
     const end = scene.from + scene.durationInFrames - TRANSITION_FRAMES / 2;
-    const target = slot.hasVideo ? 0 : 0.7;
+    // Unter einem Interview bleibt nur ein sehr leiser Teppich
+    const target = slot.hasMedia ? 0.16 : 0.7;
     const inside = interpolate(frame, [start - 12, start, end, end + 12], [0, 1, 1, 0], {
       extrapolateLeft: "clamp",
       extrapolateRight: "clamp",
@@ -87,14 +88,12 @@ const interviewFactor = (
 
 /** Hintergrundmusik mit automatischem Ducking unter Sprache und Interviews. */
 export const MusicBed: React.FC<{
-  readonly interview1File: string;
-  readonly interview2File: string;
   readonly volume?: number;
-}> = ({ interview1File, interview2File, volume = 1 }) => {
+}> = ({ volume = 1 }) => {
   const frame = useCurrentFrame();
   const slots = [
-    { id: "interview1" as const, hasVideo: interviewExists(interview1File) },
-    { id: "interview2" as const, hasVideo: interviewExists(interview2File) },
+    { id: "interview1" as const, hasMedia: interviewExists("interview1") },
+    { id: "interview2" as const, hasMedia: interviewExists("interview2") },
   ];
   const duck = duckAmount(frame);
   const level = MUSIC_BASE * (1 - duck) + MUSIC_DUCKED * duck;

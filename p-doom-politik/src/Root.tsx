@@ -13,6 +13,7 @@ import { MapScene } from "./scenes/MapScene";
 import { DilemmaScene } from "./scenes/DilemmaScene";
 import { SolutionsScene } from "./scenes/SolutionsScene";
 import { ClosingScene } from "./scenes/ClosingScene";
+import { PollScene } from "./scenes/PollScene";
 import { FPS, SCENES, TOTAL_FRAMES, type Cues, type SceneId } from "./timeline";
 
 const SCENE_COMPS: readonly { id: string; scene: SceneId; component: React.FC<{ cues: Cues }> }[] = [
@@ -28,6 +29,7 @@ const SCENE_COMPS: readonly { id: string; scene: SceneId; component: React.FC<{ 
   { id: "Dilemma", scene: "dilemma", component: DilemmaScene },
   { id: "Solutions", scene: "solutions", component: SolutionsScene },
   { id: "Closing", scene: "closing", component: ClosingScene },
+  { id: "Poll", scene: "poll", component: PollScene },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -42,20 +44,6 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{
-          interview1: {
-            filename: "experte1.mp4",
-            name: "Name Expert:in 1",
-            role: "Funktion · Institution",
-            pDoom: "XX %",
-            trimBeforeSeconds: 0,
-          },
-          interview2: {
-            filename: "experte2.mp4",
-            name: "Name Expert:in 2",
-            role: "Funktion · Institution",
-            pDoom: "XX %",
-            trimBeforeSeconds: 0,
-          },
           untertitel: false,
           musikLautstaerke: 1,
         }}

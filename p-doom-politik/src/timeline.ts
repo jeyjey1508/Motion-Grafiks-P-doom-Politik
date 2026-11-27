@@ -1,4 +1,5 @@
 import manifest from "./generated/voiceover.json";
+import interviewData from "./generated/interviews.json";
 
 /**
  * Zeitplan des Videos, berechnet aus den Längen des Voiceovers.
@@ -10,7 +11,12 @@ export const FPS = 30;
 /** Länge jedes Szenenübergangs (Überlappung zweier Szenen) */
 export const TRANSITION_FRAMES = 18;
 /** Feste Länge eines Interview-Slots (15 s) */
-export const INTERVIEW_FRAMES = 15 * FPS;
+/** Vorlauf vor dem Interview-Ton und Nachlauf danach (Frames) */
+export const INTERVIEW_LEAD = 24;
+const INTERVIEW_TAIL = 30;
+/** Länge eines Interview-Slots: Ausschnitt plus Vor- und Nachlauf */
+const interviewFrames = (id: "interview1" | "interview2") =>
+  INTERVIEW_LEAD + interviewData[id].frames + INTERVIEW_TAIL;
 
 /** Vorlauf bis zur ersten Sprachzeile einer Szene */
 const LEAD_IN = 10;
@@ -48,6 +54,7 @@ const TAIL_FOR: Partial<Record<SceneId, number>> = {
   open: 40,
   experts: 30,
   survey: 30,
+  poll: 34,
   lab: 30,
   map: 30,
   dilemma: 34,
@@ -60,6 +67,7 @@ export type SceneId =
   | "define"
   | "experts"
   | "survey"
+  | "poll"
   | "teaser1"
   | "interview1"
   | "blackbox"
@@ -78,6 +86,7 @@ export const SCENE_ORDER: readonly SceneId[] = [
   "define",
   "experts",
   "survey",
+  "poll",
   "teaser1",
   "interview1",
   "blackbox",
@@ -135,7 +144,7 @@ const manifestScenes = manifest.scenes as { id: string; lines: ManifestLine[] }[
 
 const buildScene = (id: SceneId): Omit<SceneTiming, "from"> => {
   if (id === "interview1" || id === "interview2") {
-    return { id, durationInFrames: INTERVIEW_FRAMES, cues: {} };
+    return { id, durationInFrames: interviewFrames(id), cues: {} };
   }
   const scene = manifestScenes.find((s) => s.id === id);
   if (!scene) {
