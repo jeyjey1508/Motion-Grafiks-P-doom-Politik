@@ -295,7 +295,7 @@ export const OpenScene: React.FC<{ readonly cues: Cues }> = ({ cues }) => {
         <Letters text="P(doom)" at={titleAt} size={360} stagger={1.8} glow={COLORS.red} accent={{ start: 2, end: 6, color: COLORS.red }} />
         <Beat at={titleAt + 16} style={{ marginTop: 26 }}>
           <div style={{ fontFamily: FONT.sans, fontSize: 50, fontWeight: 800, color: COLORS.inkSoft }}>
-            Die Überlebenswahrscheinlichkeit im KI-Zeitalter
+            Die Untergangswahrscheinlichkeit im KI-Zeitalter
           </div>
         </Beat>
       </AbsoluteFill>
